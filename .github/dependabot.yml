@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /src/backdoor-demo
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: npm
+    directory: /src/exfiltration-demo
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: npm
+    directory: /src/malware-simulators/backdoor-simulator
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: npm
+    directory: /src/malware-simulators/exfiltration-simulator
+    schedule:
+      interval: weekly
